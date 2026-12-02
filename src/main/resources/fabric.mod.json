@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "newstate",
+  "version": "${version}",
+  "name": "Новое государство",
+  "description": "Основывай государство, строй города, управляй NPC.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.newstate.NewStateMod"],
+    "client": ["com.newstate.client.NewStateClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
